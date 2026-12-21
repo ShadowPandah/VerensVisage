@@ -1,0 +1,14 @@
+{
+  "Nickname": "Veren’s Visage",
+  "Visibility": "Visible",
+  "OneLineDescription": "Keep the corrected face on Veren and the gear from Immersive Weapons.",
+  "LongDescription": "AI-generated Skyrim Special Edition patcher. Reads enabled NPC overrides, preserves unrelated fields and skips ambiguous conflicts. See the README for compatibility and testing.",
+  "PreferredAutoVersioning": "Default",
+  "RequiredMods": [
+    "Unofficial Skyrim Special Edition Patch.esp",
+    "Immersive Weapons.esp"
+  ],
+  "TargetedReleases": [
+    "SkyrimSE"
+  ]
+}
