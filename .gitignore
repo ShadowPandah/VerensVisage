@@ -1,0 +1,16 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.log
+*.esp
+*.esl
+*.esm
+*.bsa
+*.dll
+*.exe
+*.pdb
+*.pending
+settings.json
+registry.json
