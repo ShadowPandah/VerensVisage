@@ -37,3 +37,11 @@ Offline Release compilation and a read-only check using Veren from USSEP and Imm
 - [OpenAI Codex](https://github.com/codex) contributed the AI-generated implementation, documentation and checks.
 
 The linked mods and upstream tools belong to their respective authors.
+
+## If the patcher browser has no match
+
+1. In Synthesis, choose Skyrim Special Edition and add a Git patcher.
+2. Paste `https://github.com/ShadowPandah/VerensVisage` and choose `VerensVisage/VerensVisage.csproj`.
+3. Check the USSEP version and FaceGen files listed above before running the patcher.
+
+[Browse the other Skyrim Synthesis projects](https://github.com/stars/ShadowPandah/lists/skyrim-synthesis-patchers)
